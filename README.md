@@ -1,8 +1,8 @@
 # Mailbox Quiescence 9k — Tiny Checkers
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
-[![owner](https://img.shields.io/badge/owner-binasalama12-green)](https://github.com/binasalama12)
-[![repo](https://img.shields.io/badge/repo-tiny--checkers--01--run--20261201--w2-orange)](https://github.com/binasalama12/tiny-checkers-01-run-20261201-w2)
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/binasalama12/tiny-checkers-01-run-20261201-w2/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/binasalama12/tiny-checkers-01-run-20261201-w2/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
 A 4KB checkers engine for the make.fun tiny-checkers-01-run-20261201 bounty:
 mailbox 32-square board, negamax alpha-beta with transposition table, killer
